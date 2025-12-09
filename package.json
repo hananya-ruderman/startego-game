@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/hananya-ruderman/startego-game/issues"
   },
-  "homepage": "https://github.com/hananya-ruderman/startego-game#readme"
+  "homepage": "https://github.com/hananya-ruderman/startego-game#readme",
+  "dependencies": {
+    "analiza-sync": "^1.0.1"
+  }
 }

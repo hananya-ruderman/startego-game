@@ -5,15 +5,12 @@ function createSoldiers(name = "computer") {
         for (let j = 0; j < soldiersAmount[i]; j++) {
             let soldier = {owner: name, value: i + 1 }
             soldiersList.push(soldier)
-            
-
-
         }
     }
-    console.log(soldiersList.length)
+    
     return soldiersList
 }
 
 export default { createSoldiers }
 
-let l=console.log(createSoldiers())
+
