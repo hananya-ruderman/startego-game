@@ -11,9 +11,15 @@ const playerSoldiers = soldiers.createSoldiers(usreName)
 const computerSoldiers = soldiers.createSoldiers()
 const playBoard = board.placeSoldiersInBoard(computerSoldiers, playerSoldiers, theBoard)
 const displayBoardForPlayer = board.displeyBoard(theBoard)
-console.log(displayBoardForPlayer)
+
+input("are you ready to start? ")
 let game = true
 while (game){
+    console.table(displayBoardForPlayer)
+    input("ready for next turn? ")
     theGame.initGame(playBoard, usreName, computer)
-    game = false
+    let temp = usreName
+    usreName = computer
+    computer = temp
+
 }
